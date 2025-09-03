@@ -1,0 +1,51 @@
+Company_Name,Industry,Location,Employee_Count,Revenue_in_Million_USD,Profit_Margin_%,Year_Founded,Company_Size,Profit_in_Million_USD
+Company_1,Manufacturing,San Francisco,3729,421.01,28.89,2020-01-01,Large,121.62978899999999
+Company_2,Manufacturing,Austin,1468,119.87,25.03,2003-01-01,Large,30.003461000000005
+Company_3,Finance,Chicago,2803,393.93,6.31,2011-01-01,Large,24.856982999999996
+Company_4,Tech,Seattle,2524,339.9,32.62,2020-01-01,Large,110.87537999999999
+Company_5,Tech,San Francisco,4308,2.24,33.2,2002-01-01,Large,0.7436800000000001
+Company_6,Education,San Francisco,4234,142.29,20.11,1992-01-01,Large,28.614518999999998
+Company_7,Manufacturing,Austin,2896,109.45,19.08,1995-01-01,Large,20.883059999999997
+Company_8,Tech,New York,2273,261.41,19.87,2021-01-01,Large,51.94216700000001
+Company_9,Retail,Chicago,4427,179.93,11.61,2022-01-01,Large,20.889873
+Company_10,Healthcare,San Francisco,1222,128.33,18.12,2001-01-01,Large,23.253396000000002
+Company_11,Tech,New York,173,104.59,29.09,2016-01-01,Medium,30.425231
+Company_12,Healthcare,Chicago,1010,182.65,28.69,1994-01-01,Large,52.402285
+Company_13,Manufacturing,San Francisco,1976,254.32,28.01,1980-01-01,Large,71.235032
+Company_14,Finance,San Francisco,2496,185.67,29.23,2013-01-01,Large,54.271341
+Company_15,Retail,New York,2528,485.47,29.44,1994-01-01,Large,142.922368
+Company_16,Finance,Austin,3229,230.34,24.08,1985-01-01,Large,55.465872
+Company_17,Education,Seattle,2909,110.7,6.88,2004-01-01,Large,7.61616
+Company_18,Manufacturing,San Francisco,3831,16.17,17.31,1991-01-01,Large,2.7990269999999997
+Company_19,Retail,Boston,1784,327.68,16.63,1981-01-01,Large,54.493184
+Company_20,Finance,Chicago,2254,405.24,35.44,2012-01-01,Large,143.617056
+Company_21,Healthcare,Chicago,1409,272.19,30.95,2012-01-01,Large,84.242805
+Company_22,Finance,Seattle,937,361.44,35.96,1996-01-01,Medium,129.973824
+Company_23,Manufacturing,San Francisco,4898,283.14,26.86,2021-01-01,Large,76.05140399999999
+Company_24,Retail,New York,73,375.43,22.03,2007-01-01,Small,82.70722900000001
+Company_25,Retail,Seattle,3193,129.25,14.5,2008-01-01,Large,18.741249999999997
+Company_26,Manufacturing,Chicago,4368,233.93,26.58,1988-01-01,Large,62.178594
+Company_27,Manufacturing,Seattle,674,344.84,16.26,1992-01-01,Medium,56.070984
+Company_28,Education,Austin,815,337.52,31.9,1982-01-01,Medium,107.66888
+Company_29,Finance,Austin,1359,148.64,10.69,1988-01-01,Large,15.889615999999998
+Company_30,Education,Seattle,2784,212.61,13.35,2005-01-01,Large,28.383435000000002
+Company_31,Retail,Boston,1734,22.38,6.03,2002-01-01,Large,1.3495139999999999
+Company_32,Tech,Chicago,3701,35.88,11.39,2019-01-01,Large,4.0867320000000005
+Company_33,Retail,Chicago,2704,459.19,20.34,1983-01-01,Large,93.399246
+Company_34,Education,San Francisco,4396,269.52,5.26,1999-01-01,Large,14.176751999999999
+Company_35,Retail,Chicago,830,192.82,9.6,1985-01-01,Medium,18.51072
+Company_36,Finance,San Francisco,732,479.49,28.48,1983-01-01,Medium,136.558752
+Company_37,Tech,Boston,4881,272.78,8.87,2018-01-01,Large,24.195585999999995
+Company_38,Manufacturing,Seattle,3508,77.69,25.7,1984-01-01,Large,19.96633
+Company_39,Finance,Chicago,2569,106.95,23.5,2011-01-01,Large,25.13325
+Company_40,Tech,San Francisco,4770,115.74,19.53,1996-01-01,Large,22.604022
+Company_41,Education,Austin,709,68.88,20.13,1991-01-01,Medium,13.865543999999998
+Company_42,Education,San Francisco,2841,257.72,20.48,1993-01-01,Large,52.78105600000001
+Company_43,Healthcare,Austin,1073,484.11,30.35,2008-01-01,Large,146.927385
+Company_44,Healthcare,New York,4642,355.51,7.49,2022-01-01,Large,26.627699000000003
+Company_45,Finance,Boston,1016,395.01,22.23,1995-01-01,Large,87.810723
+Company_46,Finance,Seattle,2270,401.36,23.21,1986-01-01,Large,93.15565600000001
+Company_47,Retail,Austin,137,138.14,32.62,2009-01-01,Medium,45.06126799999999
+Company_48,Healthcare,Seattle,3712,430.66,7.63,2010-01-01,Large,32.859358
+Company_49,Manufacturing,New York,1402,307.44,14.42,2011-01-01,Large,44.332848
+Company_50,Tech,Boston,2735,461.77,16.47,2020-01-01,Large,76.053519
